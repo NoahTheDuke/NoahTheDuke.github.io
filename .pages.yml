@@ -19,7 +19,8 @@ content:
             - name: at-uri
               type: string
             - name: tags
-              type: list
+              type: string
+              list: true
             - name: body
               type: rich-text
       - name: pages
