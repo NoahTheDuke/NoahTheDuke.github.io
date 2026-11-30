@@ -31,7 +31,7 @@ Postcasts I'm listening to, most to least actively:
 * [404 Media's podcast](https://www.404media.co)
 * [Eggplant: The Secret Lives of Games](https://eggplant.show/)
 
-Video games I'm playing (tracked on [backloggd](https://www.backloggd.com/u/NoahTheDuke/games/added/type:playing/)):
+Video games I'm playing (tracked on [backloggd](https://www.backloggd.com/u/NewNaomi/games/added/type:playing/)):
 
 * [Star Wars Outlaws](https://backloggd.com/games/star-wars-outlaws/)<br>
   I finished the main campaign months ago but keep picking it up as my cool-down game. I'm slowly chipping away at all of the upgrades for the blaster and ship, I've got roughly 2 vaults left for Jet Kordova's Legacy, and then I'm gonna use a guide to find all of the trinkets.

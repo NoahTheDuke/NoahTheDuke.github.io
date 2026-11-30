@@ -16,4 +16,4 @@ I also don't need pages and pages of "Here's how tiktok works" or "Here's how On
 
 All in all, I feel medium? I loved Margo and Jinx and Bodhi, and could have spent many more hours in their company. The rest was only so-so.
 
-(Crossposted from [Hardcover](https://hardcover.app/books/margos-got-money-troubles/reviews/@NoahTheDuke).)
+(Crossposted from [Hardcover](https://hardcover.app/books/margos-got-money-troubles/reviews/@NewNaomi).)

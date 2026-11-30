@@ -6,7 +6,7 @@ navbar: true
 
 Last updated: November 2026
 
-[Books I've read recently](https://hardcover.app/@NoahTheDuke):
+[Books I've read recently](https://hardcover.app/@NewNaomi):
 
 * The Silmarillion by J.R.R. Tolkein
 * We Could Be Rats by Emily R. Austin
@@ -16,7 +16,7 @@ Last updated: November 2026
 * The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reed
 * In the Event of Love by Courtney Kae
 
-[Video games I've played recently](https://www.backloggd.com/u/NoahTheDuke):
+[Video games I've played recently](https://www.backloggd.com/u/NewNaomi):
 
 * Lazy Kickers (Steam)
 * Galactic Racer (PS5)

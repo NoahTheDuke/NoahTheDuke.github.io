@@ -22,4 +22,4 @@ this book gave me the feeling most romances aim for, which is the warmth and ten
 
 all in all, a perfect book for the plane.
 
-[my much shorter review on Hardcover.app](https://hardcover.app/books/like-in-love-with-you/reviews/@NoahTheDuke)
+[my much shorter review on Hardcover.app](https://hardcover.app/books/like-in-love-with-you/reviews/@NewNaomi)
