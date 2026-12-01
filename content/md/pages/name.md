@@ -1,6 +1,6 @@
 ---
 title: my name
-date: 2026-11-16
+date: 2026-12-01
 ---
 
 my name is naomi.
@@ -34,3 +34,5 @@ i don't like the "deadname" phrasing (i find it to be unnecessarily harsh and cr
 > you have been using "noahtheduke" for 20 years and "noahbogart.com" for 3. what are you gonna do about those?
 
 man i don't fuckin know. i've been switching away from "noahtheduke" already, so that process will now point to whatever new handle i choose, and "noahbogart.com" is only for atproto stuff which should hopefully swap over because good apps use the did:plc and not my literal handle lol. but yolo i guess.
+
+UPDATE, 2026-12-01: i've decided on `newnaomi` where `naomibogart` doesn't feel appropriate.
