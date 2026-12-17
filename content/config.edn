@@ -1,7 +1,7 @@
 {:site-title                   "Thoughts and bits"
  :author                       "Naomi Bogart"
  :description                  ""
- :site-url                     "https://noahbogart.com/"
+ :site-url                     "https://naomibogart.com/"
  :post-root                    "posts"
  :page-root                    "pages"
  :post-root-uri                "posts"
