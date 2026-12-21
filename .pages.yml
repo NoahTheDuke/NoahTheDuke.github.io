@@ -1,4 +1,7 @@
 media: content/img
+settings:
+  content:
+    merge: true
 content:
   - name: all
     label: All
