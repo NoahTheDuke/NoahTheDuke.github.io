@@ -22,6 +22,9 @@ content:
                 time: true
             - name: at-uri
               type: string
+            - name: draft
+              type: boolean
+              default: false
             - name: tags
               type: string
               list: true
