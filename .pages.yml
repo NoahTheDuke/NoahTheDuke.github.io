@@ -17,6 +17,7 @@ content:
         fields:
             - name: title
               type: string
+              default: "{year}-{month}-{day}-new.md"
             - name: date
               type: date
               options:
