@@ -18,7 +18,9 @@ content:
             - name: title
               type: string
             - name: date
-              type: string
+              type: date
+              options:
+                time: true
             - name: at-uri
               type: string
             - name: tags
