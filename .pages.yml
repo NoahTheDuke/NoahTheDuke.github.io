@@ -19,7 +19,6 @@ content:
             - name: date
               type: date
               options:
-                timezone: EST
                 time: true
             - name: at-uri
               type: string
