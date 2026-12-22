@@ -12,6 +12,6 @@ to receive a present is to be asked to perform gratitude and excitement, regardl
 
 on the other side, what could i possibly buy someone else? my wife has many creative activities, but no matter how much she shares with me, i can't possibly know what she does about them so anything i could get her would be entry-level trash. she has a ton of jewelry, what is one more pair of earrings or necklace? instead i have a responsibility to be thoughtful, to show care and understanding of someone on a deep enough level that the recipient doesn't experience what i'm currently experiencing.
 
-if it's the thought that counts, then why involve the presents at all?
+if it's the thought that counts, then why involve the presents at all? and if we're giving specific lists of items to each other, why go through the hassle instead of buying our shit for ourselves?
 
 i just want to make cookies and listen to christmas music and watch some holiday movies. leave me out of the rest.
