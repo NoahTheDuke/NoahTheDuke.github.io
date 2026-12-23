@@ -10,7 +10,8 @@
         dev.weavejester/medley {:mvn/version "1.10.0"}
         org.clojure/data.json {:mvn/version "2.5.0"}
         metosin/malli {:mvn/version "0.20.3"}
-        com.vladsch.flexmark/flexmark-all {:mvn/version "0.64.8"}}
+        com.vladsch.flexmark/flexmark-all {:mvn/version "0.64.8"}
+        com.rometools/rome {:mvn/version "2.2.0"}}
  :aliases {:dev {}
            :test {}
            :repl/rebel {:extra-paths ["dev"]

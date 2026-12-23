@@ -24,8 +24,9 @@
   (:import
    (java.io File)
    (java.net URLEncoder)
+   [java.text DateFormat]
    (java.time ZoneId ZonedDateTime)
-   (java.util Date Locale)))
+   (java.util Date Locale TimeZone)))
 
 
 (def biel-mean-time (ZoneId/of "UTC+01:00"))
@@ -196,14 +197,25 @@
   (or (m/index-of (:pages-order config) (fs/file-name page))
       (:page-index page-meta)))
 
+; isoFormat.setTimeZone(TimeZone.getTimeZone("UTC"));
+
+(def simple-date
+  (doto (java.text.SimpleDateFormat. "yyyy-MM-dd")
+    (.setTimeZone (TimeZone/getTimeZone "UTC"))))
+
+(defn get-config-date-format
+  [fmt]
+  (doto (java.text.SimpleDateFormat. fmt)
+    (.setTimeZone (TimeZone/getTimeZone "UTC"))))
+
 (defn parse-date [date-str fmt filename]
   (cond
     (= "<<now>>" date-str)
     (Date/from (java.time.Instant/now))
     (= 10 (count date-str))
-    (.parse (java.text.SimpleDateFormat. "yyyy-MM-dd") date-str)
+    (DateFormat/.parse simple-date date-str)
     date-str
-    (.parse (java.text.SimpleDateFormat. fmt) date-str)
+    (DateFormat/.parse (get-config-date-format fmt) date-str)
     filename
     (util/parse-post-date filename "yyyy-MM-dd")))
 
@@ -693,11 +705,11 @@
      (->> (sitemap/generate site-url config)
           (cryogen-io/create-file (cryogen-io/path "/" blog-prefix "sitemap.xml")))
      (println (blue "generating main rss"))
-     (->> (rss/make-channel config posts)
+     (->> (rss/make-feed config posts)
           (cryogen-io/create-file (cryogen-io/path "/" blog-prefix rss-name)))
      (when (:rss-filters config)
-       (println (blue "generating filtered rss")))
-     (rss/make-filtered-channels config posts-by-tag))))
+       (println (blue "generating filtered rss"))
+       (rss/make-filtered-channels config posts-by-tag)))))
 
 (defn compile-assets-timed
   "See the docstring for [[compile-assets]]"
