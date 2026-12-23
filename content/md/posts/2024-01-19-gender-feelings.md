@@ -14,7 +14,7 @@ after much introspection, i am not trans. i feel great in my body, i like being 
 
 i've spent a lot of time thinking about and wondering if i am trans tho. it's like an itch in my brain i keep poking at. the only moment that's ever said to me, "hey maybe you're trans", i tried on my girlfriend's bra and then put my metal t-shirt on over it in 2016 and was overcome with erotic feelings towards myself in the mirror. is that enough to say, "yep, time to transition?" i don't think so. it's very light evidence towards being trans and very heavy evidence to liking women/femininity imo.
 
-in 2017 i spent the summer wearing dresses, in part because fuck the patriarchy but also because dresses seem comfortable and nice and breezy. why do women get comfy clothes but not men? i enjoyed it but it was a lot of work to find dresses that fit and matched my style, so i gave it up. at no point did i ever experience gender feelings.
+in 2018 i spent the summer wearing dresses, in part because fuck the patriarchy but also because dresses seem comfortable and nice and breezy. why do women get comfy clothes but not men? i enjoyed it but it was a lot of work to find dresses that fit and matched my style, so i gave it up. at no point did i ever experience gender feelings.
 
 why the itch then? where's it coming from?
 
