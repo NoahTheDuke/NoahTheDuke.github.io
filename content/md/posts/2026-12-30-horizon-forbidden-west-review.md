@@ -1,6 +1,6 @@
 ---
 title: horizon forbidden west review
-date: 2026-12-30T01:40
+date: 2026-12-30T20:40
 at-uri: https://bsky.app/profile/naomibogart.com/post/3n5tz6yr3t22c
 draft: false
 tags:
