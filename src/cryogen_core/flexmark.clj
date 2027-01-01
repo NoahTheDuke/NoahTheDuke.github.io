@@ -64,7 +64,7 @@
 (def Metadata
   (m/schema
    [:map
-    [:title :string]
+    [:title {:optional true} :string]
     [:layout {:optional true} :keyword]
     [:date {:optional true} :string]
     [:author {:optional true} :string]
