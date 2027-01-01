@@ -13,7 +13,6 @@ content:
         path: content/md/posts
         filename:
           template: "{year}-{month}-{day}-{primary}.md"
-          field: true
         fields:
             - name: title
               type: string
